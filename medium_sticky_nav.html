@@ -1,0 +1,112 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Sticky Navigation Exercise</title>
+        <!-- Load your css file here -->
+        <style>
+
+            *{
+                box-sizing: border-box;
+                padding: 0;
+                margin: 0;
+            }
+            header {
+                background-color: #394f63;
+                color: white;
+                padding: 20px;
+                text-align: center;
+            }
+
+            footer {
+                background-color: #394f63;
+                color: white;
+                padding: 20px;
+                text-align: center;
+            }
+            .sticky-nav {
+                position: sticky;
+                top: 0;
+                left: 0;
+                z-index: 1;
+                background-color: #435c71;
+                padding: 10px;
+            }
+
+            .content-section {
+                min-height: 100vh;
+                padding: 40px;
+            }
+
+            .content-section {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
+
+            #section1 {
+                background-color: #f0f3f4;
+                font-size: 1.5em;
+                
+            }
+            #section2 {
+                background-color: #c9ced1;
+                font-size: 1.5em;
+            }
+            #section3 {
+                background-color: #a5b4b5;
+                font-size: 1.5em;
+            }
+            .sticky-nav a:hover {
+                color: violet;
+            }
+
+            .sticky-nav ul {
+                list-style: none;
+                display: flex;
+                justify-content: space-around;
+            }
+
+            .sticky-nav li {
+                display: inline;
+            }
+
+            .sticky-nav a {
+                color: white;
+                text-decoration: none;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Website Title</h1>
+        </header>
+
+        <nav class="sticky-nav">
+            <ul>
+                <li><a href="#section1">Section 1</a></li>
+                <li><a href="#section2">Section 2</a></li>
+                <li><a href="#section3">Section 3</a></li>
+            </ul>
+        </nav>
+
+        <section id="section1" class="content-section">
+            <h2>Section 1</h2>
+            <p>Content for section 1...</p>
+        </section>
+
+        <section id="section2" class="content-section">
+            <h2>Section 2</h2>
+            <p>Content for section 2...</p>
+        </section>
+
+        <section id="section3" class="content-section">
+            <h2>Section 3</h2>
+            <p>Content for section 3...</p>
+        </section>
+
+        <footer>
+            <p>Footer content</p>
+        </footer>
+    </body>
+</html>

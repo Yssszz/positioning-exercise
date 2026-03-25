@@ -1,0 +1,58 @@
+    <!doctype html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8" />
+            <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+            <title>Document</title>
+            <style>
+                html {
+                    font-size: 16px;
+                }
+                .container {
+                    width: fit-content;
+                    border: 1px solid gray;
+                    background-color: #f0f0f0;
+                    padding: 30px;
+                    display: flex;
+                    flex-direction: column;
+                    min-width: 700px;
+                    margin: auto;
+                    margin-top: 100px;
+                    line-height: 1.6;
+                }
+                .container h1 {
+                    font-size: 36px;
+                    border-bottom: 3px solid black;
+                    padding-bottom: 10px;
+                    margin-bottom: 20px;
+                    color: #9de73c;
+                }
+
+                .container h2 {
+                    font-size: 1.5em;
+                    color: rgb(191, 144, 50);
+                }
+
+                .container p {
+                    font-size: 1rem;
+                    color: #3caee7;
+                }
+
+                .highlight {
+                    font-size: 2em;
+                    color: #e74c3c;
+                    font-weight: bold;
+                    background-color: #fff3f3;
+                    padding: 0 5px;
+                }
+            </style>
+        </head>
+        <body>
+            <div class="container">
+                <h1>Main Heading with Pixels</h1>
+                <h2>Subheading with Ems</h2>
+                <p>Body text using rems...</p>
+                <p>Text with <span class="highlight">highlighted content</span> using ems.</p>
+            </div>
+        </body>
+    </html>
